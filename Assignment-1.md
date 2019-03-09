@@ -1,21 +1,21 @@
 Youtube Link ：https://www.youtube.com/watch?v=8l-2mV-yaS0&t=34s
 
-## `Class Diagram : `
+Class Diagram: 
 
 ![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/class%20diagram.PNG)
 
-## `Output ：`
+Output ：
 
-### `1. Actor Point & Use Case`
+1. Actor Point & Use Case
 ![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/output1.PNG)
 
-### `2. T Factor, Technical Complexity Factor, Size of Use Case`
+2. T Factor, Technical Complexity Factor, Size of Use Case
 ![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/output2.PNG)
 
-### `3. E Factor, Experience Factor, Use Case Point`
+3. E Factor, Experience Factor, Use Case Point
 ![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/output3.PNG)
 
-### `4. Total Man-Hours, Adjusted Man-Hours`
+4. Total Man-Hours, Adjusted Man-Hours
 ![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/output3.PNG)
 
 References
@@ -30,4 +30,4 @@ References
 5. A Use-Case is a series of related interactions between a user and a system that enables the user to achieve a goal.
 Use-Cases are a way to capture the functional requirements of a system. The user of the system is referred to as an ‘Actor’. Use-Cases are fundamentally in text form. (https://www.tutorialspoint.com/estimation_techniques/estimation_techniques_use_case_points.htm)
 
-6. The try block contains a set of statements where an exception can occur. A try block is always followed by a catch block, which handles the exception that occurs in the associated try block. A try block must be followed by catch blocks or finally block or both. (https://beginnersbook.com/2013/04/try-catch-in-java/)``
+6. The try block contains a set of statements where an exception can occur. A try block is always followed by a catch block, which handles the exception that occurs in the associated try block. A try block must be followed by catch blocks or finally block or both. (https://beginnersbook.com/2013/04/try-catch-in-java/)
