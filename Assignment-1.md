@@ -6,14 +6,14 @@ Class Diagram:
 
 Output ：
 
-1. Actor Point & Use Case
 ![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/output1.PNG)
 
-2. T Factor, Technical Complexity Factor, Size of Use Case
 ![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/output2.PNG)
 
-3. E Factor, Experience Factor, Use Case Point
 ![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/output3.PNG)
 
-4. Total Man-Hours, Adjusted Man-Hours
-![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/output3.PNG)
+![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/output4.PNG)
+
+Error Output : 
+
+![](https://github.com/ChongMeiYong/254459-STIW3054-A182-A1/blob/master/wrong%20input.PNG)
